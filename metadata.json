@@ -1,0 +1,8 @@
+{
+  "name": "Copy of InternMatch AI",
+  "description": "A comprehensive AI-powered internship recommendation and matching platform for AI & Data Science students, featuring skill gap analysis, resume parsing, and personalized learning roadmaps.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
